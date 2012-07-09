@@ -1,1 +1,1 @@
-Welcome to the columnist wiki!
+Welcome to the prose wiki!
