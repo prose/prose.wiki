@@ -1,4 +1,4 @@
-__ Note: this wiki page reflects options added in the v1.0.0 branch and is subject to change__
+__Note: this wiki page reflects options added in the v1.0.0 branch and is subject to change__
 
 Prose allows you to include a `_config.yml` file to your project making it easy to configure a project managed in prose. If your project was built using [Jekyll](https://github.com/mojombo/jekyll) you should already have a `_config.yml` To get started add the following line to this file:
 
