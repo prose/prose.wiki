@@ -1,1 +1,1 @@
-[[_TOC_]]
+Welcome to the prose wiki!
