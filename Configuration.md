@@ -9,7 +9,7 @@ The following is a list of the currently supported configuration options.
 | Setting | Config | Specific to Jekyll | Description |
 | ---- | ---- | ---- | ---- |
 | Set Root URL | rooturl: "DIRECTORY" | No | Restricts authoring access to a certain directory | 
-| Set Site URL | siteurl: "Domain (e.g. http://example.com/)" | No | Domain name of the live version of the site. If present, Prose will pull assets from this domain and show previews in full layout | 
+| Set Site URL | siteurl: "Domain (e.g. http://example.com/)" | Yes | Turns on Jekyll layout previews. Domain name of the live version of the site. | 
 | Metadata defaults | [See configuration overview below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
 
