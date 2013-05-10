@@ -13,9 +13,9 @@ The following is a list of the currently supported configuration options.
 | Metadata defaults | [See configuration overview below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
 
-### <a id='metadata'>Metadata Configuration</a>
+## <a id='metadata'>Metadata Configuration</a>
 
-# Sample `_prose.yml` metadata configuration
+### Sample `_prose.yml` metadata configuration
 ```
 prose:
   metadata:
@@ -38,16 +38,16 @@ prose:
           selected: "item2"
 ```
 
-# `directory`
+### `directory`
 Define default metadata editor fields for a given directory, subdirectories will inherit these default fields.
 
-## `name`
+#### `name`
 String representing the YAML frontmatter key to be added.
 
-## `field`
+#### `field`
 Form element for entering or selecting a YAML frontmatter value matching `name` key.
 
-### `element`
+##### `element`
 
 | Metadata Editor Element | Value | HTML |
 | ---- | ---- | --- |
@@ -57,13 +57,13 @@ Form element for entering or selecting a YAML frontmatter value matching `name` 
 | `select` | `string` | `<select name="name">`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</input>` |
 | `multiselect` | `[string, string]` | `<select name="name" multiple>`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</input>` |
   
-### `label`
+##### `label`
 `<label for="name">label</label>`
 
-### `placeholder`
+##### `placeholder`
 Placeholder text for `select` dropdowns.
 
-### `options`
+##### `options`
 `<option value="value">name</option>` elements for `select` dropdowns.
 ```
 - name: "Item 1"
@@ -72,9 +72,9 @@ Placeholder text for `select` dropdowns.
   value: "item2"
 ```
 
-### `selected`
+##### `selected`
 - pre-selected `value` from `options` for `select` dropdowns.
 
-### `value`
+##### `value`
 - `true`/`false` for `button` and `checkbox` form elements
 - default value for `text` fields
