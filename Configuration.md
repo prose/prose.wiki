@@ -36,6 +36,7 @@ prose:
             - name: "Item 2"
               value: "item2"
           selected: "item2"
+      - key: value
 ```
 
 ### `directory`
