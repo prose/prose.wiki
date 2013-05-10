@@ -36,7 +36,6 @@ prose:
             - name: "Item 2"
               value: "item2"
           selected: "item2"
-      - key: value
 ```
 
 ### `directory`
@@ -79,6 +78,3 @@ Placeholder text for `select` dropdowns.
 ##### `value`
 - `true`/`false` for `button` and `checkbox` form elements
 - default value for `text` fields
-
-#### `key: value`
-Key/value pairs will show up as raw YAML in the metadata editor.
