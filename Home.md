@@ -1,1 +1,1 @@
-Welcome to the prose wiki!
+ #REDIRECT [[_page]]
