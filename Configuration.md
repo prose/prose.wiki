@@ -51,8 +51,8 @@ Form element for entering or selecting a YAML frontmatter value matching `name` 
 | `button` | `boolean` |
 | `checkbox` | `boolean` | `<input type="checkbox" checked="checked" />` |
 | `text` | `string` | `<input type="text" name="name" value="value" />` |
-| `select` | `string` | `<select name="name">`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</input>` |
-| `multiselect` | `[string, string]` | `<select name="name" multiple>`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</input>` |
+| `select` | `string` | `<select name="name">`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</select>` |
+| `multiselect` | `[string, string]` | `<select name="name" multiple>`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</select>` |
   
 ##### label
 `<label for="name">label</label>`
