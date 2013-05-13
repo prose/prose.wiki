@@ -1,1 +1,1 @@
- #REDIRECT [[_page]]
+ #REDIRECT [[_pages]]
