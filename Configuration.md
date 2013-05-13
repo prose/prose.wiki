@@ -57,10 +57,10 @@ Form element for entering or selecting a YAML frontmatter value matching `name` 
 ###### label
 `<label for="name">label</label>`
 
-###### `placeholder`
+###### placeholder
 Placeholder text for `select` dropdowns.
 
-###### `options`
+###### options
 `<option value="value">name</option>` elements for `select` dropdowns.
 ```
 - name: "Item 1"
@@ -69,9 +69,9 @@ Placeholder text for `select` dropdowns.
   value: "item2"
 ```
 
-###### `selected`
+###### selected
 - pre-selected `value` from `options` for `select` dropdowns.
 
-##### `value`
+##### value
 - `true`/`false` for `button` and `checkbox` form elements
 - default value for `text` fields
