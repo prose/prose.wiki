@@ -12,7 +12,7 @@ The following is a list of the currently supported configuration options.
 
 ### <a id='metadata'>Metadata Configuration</a>
 
-#### Sample `prose.yml` metadata configuration
+#### Sample configuration for metadata
 ```
 prose:
   metadata:
