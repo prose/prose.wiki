@@ -44,7 +44,7 @@ String representing the YAML frontmatter key to be added.
 ##### field
 Form element for entering or selecting a YAML frontmatter value matching `name` key.
 
-###### element
+##### element
 
 | Metadata Editor Element | Value | HTML |
 | ---- | ---- | --- |
@@ -54,13 +54,13 @@ Form element for entering or selecting a YAML frontmatter value matching `name` 
 | `select` | `string` | `<select name="name">`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</input>` |
 | `multiselect` | `[string, string]` | `<select name="name" multiple>`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</input>` |
   
-###### label
+##### label
 `<label for="name">label</label>`
 
-###### placeholder
+##### placeholder
 Placeholder text for `select` dropdowns.
 
-###### options
+##### options
 `<option value="value">name</option>` elements for `select` dropdowns.
 ```
 - name: "Item 1"
@@ -69,7 +69,7 @@ Placeholder text for `select` dropdowns.
   value: "item2"
 ```
 
-###### selected
+##### selected
 - pre-selected `value` from `options` for `select` dropdowns.
 
 ##### value
