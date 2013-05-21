@@ -8,6 +8,7 @@ The following is a list of the currently supported configuration options.
 | ---- | ---- | ---- | ---- |
 | Root URL | `rooturl: "DIRECTORY"` | No | Restricts authoring access to a certain directory | 
 | Site URL | `siteurl: "Domain (e.g. http://example.com/)"` | Yes | Turns on Jekyll layout previews. Domain name of the live version of the site. | 
+| Site Object | `site:` | Yes | Attributes of the site object used for previews specified as URLS. At previe time, these urls will be requested to populate the site tags. Particularly useful for building site.tags and site.categories to fill out preview layouts. |
 | Metadata defaults | [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
 ### <a id='metadata'>Metadata Configuration</a>
