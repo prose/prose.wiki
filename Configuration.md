@@ -7,7 +7,9 @@ The following is a list of the currently supported configuration options.
 | Setting | Config | Specific to Jekyll | Description |
 | ---- | ---- | ---- | ---- |
 | Root URL | `rooturl: "DIRECTORY"` | No | Restricts authoring access to a certain directory | 
-| Site URL | `siteurl: "http://domain-name.com/"` | No | Turns on Jekyll layout previews. Domain name of the live version of the site. `siteurl` is also used to derive a permalink in the settings sidebar if specified. | 
+| Site URL | `siteurl: "http://domain-name.com/"` | No | Turns on Jekyll layout previews. Domain name of the live version of the site. `siteurl` is also used to derive a permalink in the settings sidebar if specified. |
+| Media Directory | `media: "DIRECTORY"` | No | Specify a media directory. This populates a listing when the image button on a Markdown file is selected. | 
+| Relative Links | `relativeLinks: "Absolute .jsonp path"` | No | Populate a list of url links to a user. This populates a list of urls when the link button on a Markdown file is selected. Assumes a structured array of objects with a key value format of, `{{"text": "Local Link", "href": "http://mapbox.com" }` | 
 | Site Object | `site:` | Yes | Attributes of the site object used for previews specified as URLS. At previe time, these urls will be requested to populate the site tags. Particularly useful for building site.tags and site.categories to fill out preview layouts. |
 | Metadata defaults | [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
