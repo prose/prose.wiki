@@ -1,5 +1,3 @@
-## Change Log
-
 __Note:__ New changes and updates are reflected now in pull requests.
 
 **1.0.0** -  *May 8 2013*
