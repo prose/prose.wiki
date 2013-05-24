@@ -20,6 +20,11 @@ The following is a list of the currently supported configuration options.
 prose:
   metadata:
     _posts:
+      - name: "categories"
+        field:
+          element: "hidden"
+          value:
+            - "post"
       - name: "layout"
         field:
           element: "text"
@@ -56,6 +61,7 @@ Form element for entering or selecting a YAML frontmatter value matching `name` 
 | `text` | `string` | `<input type="text" name="name" value="value" />` |
 | `select` | `string` | `<select name="name">`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</select>` |
 | `multiselect` | `[string, string]` | `<select name="name" multiple>`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</select>` |
+| `hidden` | `yaml` | `<input type="hidden" value="JSON.stringify(jsyaml.load(yaml))" />` |
   
 ##### label
 `<label for="name">label</label>`
@@ -78,3 +84,4 @@ Placeholder text for `select` dropdowns.
 ##### value
 - `true`/`false` for `button` and `checkbox` form elements
 - default value for `text` fields
+- raw YAML metadata for `hidden` fields
