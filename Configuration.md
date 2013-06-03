@@ -58,7 +58,8 @@ Form element for entering or selecting a YAML frontmatter value matching `name` 
 | ---- | ---- | --- |
 | `button` | `boolean` |
 | `checkbox` | `boolean` | `<input type="checkbox" checked="checked" />` |
-| `text` | `string` | `<input type="text" name="name" value="value" />` |
+| `text` | `string` | `<input type="text" name="name" value="value" data-type="text" />` |
+| `number` | `number` | `<input type="text" name="name" value="value" data-type="number" />` |
 | `select` | `string` | `<select name="name">`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</select>` |
 | `multiselect` | `[string, string]` | `<select name="name" multiple>`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</select>` |
 | `hidden` | `yaml` | `<input type="hidden" value="JSON.stringify(jsyaml.load(yaml))" />` |
