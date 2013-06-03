@@ -30,6 +30,11 @@ prose:
           element: "text"
           label: "Layout"
           value: "default"
+      - name: "order"
+        field:
+          element: "number"
+          label: "Order"
+          value: 0
       - name: "item"
         field:
           element: "select"
