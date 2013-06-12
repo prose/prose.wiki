@@ -1,4 +1,4 @@
-Prose allows you to include a `prose.yml` file to your project making it easy to configure a project managed in prose. __Note:__ If your project was built using [Jekyll](https://github.com/mojombo/jekyll) add your configurable options to `_config.yml`. To get started add the following line to either file:
+Prose allows you to include a `prose.yml` file to your project making it easy to configure a project managed in prose. __Note:__ If your project is built with [Jekyll](https://github.com/mojombo/jekyll) add your configurable options to `_config.yml`. To get started add the following line to either file:
 
 	prose:
 
