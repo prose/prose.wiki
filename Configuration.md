@@ -10,7 +10,7 @@ The following is a list of the currently supported configuration options.
 | Site URL | `siteurl: "http://domain-name.com"` | Yes | Turns on Jekyll layout previews. Domain name of the live version of the site. |
 | Media Directory | `media: "DIRECTORY"` | No | Specify a media directory. This populates a listing when the image button on a Markdown file is selected. | 
 | Relative Links | `relativeLinks: "ABSOLUTE-URL.jsonp"` | No | Populate a list of url links to a user. This populates a list of urls when the link button on a Markdown file is selected. Assumes a structured array of objects in the following key value format: `{"text": "Local Link", "href": "http://mapbox.com" }` | 
-| Metadata defaults | [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
+| Metadata Defaults | [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
 ### <a id='metadata'>Metadata Configuration</a>
 
