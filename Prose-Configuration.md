@@ -60,7 +60,20 @@ provide. Check out the following list of options available below:
 
 ### Form field attributes
 
-#### Button/Checkbox
+
+#### Button
+A button can be used to toggle on and off the value
+
+element: button
+label: _string_ Label to the user
+on: _string_ The name of the on value
+off: _string_ The name of the off value
+
+#### Checkbox
+
+element: checkbox
+label: _string_ Label to the user
+
 #### Text
 #### Textarea
 #### Button/Checkbox
