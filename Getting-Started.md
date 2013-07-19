@@ -68,7 +68,7 @@ Prose provides special features to Jekyll sites that includes:
 Prose pays particular attention to Markdown files by providing a formatting
 toolbar and in page previewing.
 
-## Quick Start
+## Hit the Ground Running
 
 If you are new to Jekyll or looking for a way to get quickly set up with Prose
 the [Starter project](https://github.com/prose/starter) is a good place to
