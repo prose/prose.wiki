@@ -1,11 +1,12 @@
-Prose allows you to include a `prose.yml` file to your project making it
-easy to configure a project managed in prose. __Note:__ If your project
-is built with [Jekyll](https://github.com/mojombo/jekyll) add your
-configurable options to `_config.yml`.
+Configurations are managed in a text based document. To start, create a
+`prose.yml` file in your project root. __Note:__ If your project uses
+[Jekyll](https://github.com/mojombo/jekyll) add configurations as an entry
+in `_config.yml`.
 
-To get started add the following line to either file:
+Configuration options are defined after adding `prose:` to the heading
 
 	prose:
+        # Configurations ...
 
 ### Configuration options.
 
