@@ -27,7 +27,8 @@ Metadata configuration refers to the yaml frontmatter present in Jekyll sites.
 Prose allows you to turn these key value pairings into friendly form elements
 or hide them completely if fields should only accept a default value. Overall,
 this provides a simpler interface where you are editing the values and not the
-keys themselves.
+keys themselves. If a front matter field is not defined in the configuration
+the output of this is defaulted to a raw output.
 
 The metadata entry begins with the name `metadata:` followed by the directory
 path to files prose should apply these rules to.
@@ -39,7 +40,25 @@ metadata:
 
 ```
 
-### Form elements
+For each front matter field you define in your configuration file there should
+be a name value that matched the name of the frontmatter key and a field
+object that describes what html element is used and how this should be
+displayed to the user.
+
+As an example, an entry like `layout: blog` in your file should be configured
+in the following way:
+
+      - name: "layout"
+        field:
+          element: "hidden"
+          value: "blog"
+
+Where name is an exact match to the frontmatter key. Here I have chosen to
+display this element as hidden to the user as this should never be altered.
+Depending on the field element you use there are a number of options you can
+provide. Check out the following list of options available below:
+
+### Form field attributes
 
 #### Button/Checkbox
 #### Text
