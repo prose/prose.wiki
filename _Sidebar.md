@@ -1,4 +1,4 @@
-##### Table of Contents
+__Table of Contents__
 
 - [[Getting Started]]
 - [[Configuration]]
