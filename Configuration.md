@@ -5,10 +5,10 @@ as an entry in `_config.yml`.
 
 Like YAML docs, options are nested after defining `prose:` as the heading:
 
-    ```yaml
-        prose:
-            # Configurations ...
-    ```
+```yaml
+    prose:
+        # Configurations ...
+```
 
 ### Configuration options.
 
