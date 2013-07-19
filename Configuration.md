@@ -10,7 +10,7 @@ prose:
     # Configurations ...
 ```
 
-### Options
+## Options
 
 | Setting | Jekyll Specific? | Description |
 | ---- | ---- | ---- |
@@ -21,52 +21,35 @@ prose:
 | `relativeLinks: "ABSOLUTE-URL.jsonp"` | No | Display's a list of links to a user from the link dropdown on markdown files. The url should be jsonp and structured as an array of objects in the following format: ```js{"text": "Local Link", "href": "http://mapbox.com" }``` |
 | [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
-### <a id='metadata'>Metadata Configuration</a>
+## <a id='metadata'>Metadata Configuration</a>
 
-#### directory
-Define default metadata editor fields for a given directory, subdirectories will inherit these default fields.
+Metadata configuration refers to the yaml frontmatter present in Jekyll sites.
+Prose allows you to turn these key value pairings into friendly form elements
+or hide them completely if fields should only accept a default value. Overall,
+this provides a simpler interface where you are editing the values and not the
+keys themselves.
 
-##### name
-String representing the YAML frontmatter key to be added.
+The metadata entry begins with the name `metadata:` followed by the directory
+path to files prose should apply these rules to.
 
-##### field
-Form element for entering or selecting a YAML frontmatter value matching `name` key.
+```yaml
+metadata:
+  _posts:
+    - # Elements ..
 
-##### element
-
-| Metadata Editor Element | Value | HTML |
-| ---- | ---- | --- |
-| `button` | `boolean` |
-| `checkbox` | `boolean` | `<input type="checkbox" checked="checked" />` |
-| `text` | `string` | `<input type="text" name="name" value="value" data-type="text" />` |
-| `number` | `number` | `<input type="text" name="name" value="value" data-type="number" />` |
-| `select` | `string` | `<select name="name">`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</select>` |
-| `multiselect` | `[string, string]` | `<select name="name" multiple>`<br />`<option value="item1">Item 1</option>`<br />`<option value="item2">Item 2</option>`<br />`</select>` |
-| `hidden` | `yaml` | `<input type="hidden" value="JSON.stringify(jsyaml.load(yaml))" />` |
-
-##### label
-`<label for="name">label</label>`
-
-##### placeholder
-Placeholder text for `select` dropdowns.
-
-##### options
-`<option value="value">name</option>` elements for `select` dropdowns.
-```
-- name: "Item 1"
-  value: "item1"
-- name: "Item 2"
-  value: "item2"
 ```
 
-##### selected
-- pre-selected `value` from `options` for `select` dropdowns.
+### Form elements
 
-##### value
-- `true`/`false` for `button` and `checkbox` form elements
-- default value for `text` fields
-- raw YAML metadata for `hidden` fields
-
+#### Button/Checkbox
+#### Text
+#### Textarea
+#### Button/Checkbox
+#### Select
+#### Multiselect
+#### Hidden
+This is particularly useful for frontmatter fields that should always have a
+fixed value and not changed. An good example is the layout field a file inherits.
 
 ### Working with content types in prose
 
@@ -76,17 +59,17 @@ sub-directories you can create custom default metadata for each.
 
 ```yaml
 prose:
-    metadata:
-      _posts:
-        - name: "category"
-          field:
-            element: "hidden"
-            value: "articles"
-      _posts/blog:
-        - name: "category"
-          field:
-            element: "hidden"
-            value: "blog"
+  metadata:
+    _posts:
+      - name: "category"
+        field:
+          element: "hidden"
+          value: "articles"
+    _posts/blog:
+      - name: "category"
+        field:
+          element: "hidden"
+          value: "blog"
 ```
 
 ### Is there a list of example configurations anywhere?
