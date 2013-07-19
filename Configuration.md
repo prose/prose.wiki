@@ -6,20 +6,20 @@ as an entry in `_config.yml`.
 Like YAML docs, options are nested after defining `prose:` as the heading:
 
 ```yaml
-    prose:
-        # Configurations ...
+prose:
+    # Configurations ...
 ```
 
-### Configuration options.
+### Configurable Options
 
-| Setting | Config | Specific to Jekyll | Description |
-| ---- | ---- | ---- | ---- |
-| Root URL | `rooturl: "DIRECTORY"` | No | Restricts authoring access to a certain directory |
-| Site URL | `siteurl: "http://domain-name.com"` | Yes | Turns on Jekyll layout previews. Domain name of the live version of the site. |
-| Media Directory | `media: "DIRECTORY"` | No | Specify a media directory. This populates a listing when the image button on a Markdown file is selected. |
-| Site Object | `site:` | Yes | Attributes added to the site object are used for live previews specified as URLS. At preview time, these urls will be requested to populate the site tags. Particularly useful for building site.tags and site.categories to fill out preview layouts. |
-| Relative Links | `relativeLinks: "ABSOLUTE-URL.jsonp"` | No | Populate a list of url links to a user. This populates a list of urls when the link button on a Markdown file is selected. Assumes a structured array of objects in the following key value format: `{"text": "Local Link", "href": "http://mapbox.com" }` |
-| Metadata Defaults | [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
+| Setting | Specific to Jekyll | Description |
+| ---- | ---- | ---- |
+| `rooturl: "DIRECTORY"` | No | Restricts authoring access to a certain directory |
+| `siteurl: "http://domain-name.com"` | Yes | Turns on Jekyll layout previews. Domain name of the live version of the site. |
+| `media: "DIRECTORY"` | No | Specify a media directory. This populates a listing when the image button on a Markdown file is selected. |
+| `site:` | Yes | Attributes added to the site object are used for live previews specified as URLS. At preview time, these urls will be requested to populate the site tags. Particularly useful for building site.tags and site.categories to fill out preview layouts. |
+| `relativeLinks: "ABSOLUTE-URL.jsonp"` | No | Populate a list of url links to a user. This populates a list of urls when the link button on a Markdown file is selected. Assumes a structured array of objects in the following key value format: `{"text": "Local Link", "href": "http://mapbox.com" }` |
+| [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
 ### <a id='metadata'>Metadata Configuration</a>
 
