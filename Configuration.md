@@ -10,7 +10,7 @@ prose:
     # Configurations ...
 ```
 
-### Configurable Options
+### Options
 
 | Setting | Jekyll Specific? | Description |
 | ---- | ---- | ---- |
@@ -66,3 +66,29 @@ Placeholder text for `select` dropdowns.
 - `true`/`false` for `button` and `checkbox` form elements
 - default value for `text` fields
 - raw YAML metadata for `hidden` fields
+
+
+### Working with content types in prose
+
+Not all content is the same. Jekyll sites can have blogs, static pages,
+you name it! By structuring the type of content on your site into
+sub-directories you can create custom default metadata for each.
+
+```yaml
+prose:
+    metadata:
+      _posts:
+        - name: "category"
+          field:
+            element: "hidden"
+            value: "articles"
+      _posts/blog:
+        - name: "category"
+          field:
+            element: "hidden"
+            value: "blog"
+```
+
+### Is there a list of example configurations anywhere?
+
+Yes! An ever growing one that you can add to as well. Check out [[Sites Using Prose]]
