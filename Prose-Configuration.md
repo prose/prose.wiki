@@ -91,9 +91,11 @@ to be a jsonp file that links to a json file structured in the following format:
 `{"name": "Granny Apples", "value": "granny-apples" }` if this is an array key
 value should look like:
 
-    options:
-      - name: 'Granny Apples'
-        value: 'granny-apples'
+```yaml
+options:
+  - name: 'Granny Apples'
+    value: 'granny-apples'
+```
 
 - __placeholder__: _(optional string)_ Helper text if no value is provided
 - __lang__: _(optional string)_ Helper text if no value is provided
