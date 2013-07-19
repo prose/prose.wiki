@@ -1,6 +1,6 @@
 __Table of Contents__
 
 - [[Getting Started]]
-- [[Configuration]]
+- [[Prose Configuration]]
 - [[Sites Using Prose]]
 - [[Changelog]]

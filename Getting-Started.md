@@ -69,7 +69,7 @@ prose:
           value: ""
 ```
 
-Learn more about configurations on the [[Configuration]] page.
+Learn more about configurations on the [[Prose Configuration]] page.
 
 #### Markdown Features
 Prose pays particular attention to Markdown files by providing a formatting
