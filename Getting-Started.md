@@ -6,7 +6,7 @@ for free, or set up your own [GitHub webhook server](http://developmentseed.org/
 
 ### Features
 
-#### Configurations for site management
+#### Configurations
 Often you want to provide site maintainers access to create and edit content
 but not direct access to the source code that runs a project. Or, you desire
 a simple authoring environment that is focused on what matters to you.
@@ -17,37 +17,39 @@ You can set up configurations by creating a `prose.yml` file (for non-jekyll
 sites) or add configurations as an entry in `_config.yml` (on Jekyll sites)
 An example configuration looks like this:
 
-    prose:
-      rooturl: '_posts'
-      siteurl: 'http://prose.github.io/starter/'
-      relativeLinks: 'http://prose.github.io/starter/links.jsonp'
-      media: 'media'
-      metadata:
-        _posts:
-          - name: "layout"
-            field:
-              element: "hidden"
-              value: "blog"
-          - name: "tags"
-            field:
-              element: "multiselect"
-              label: "Add Tags"
-              placeholder: "Choose Tags"
-              options:
-                - name: "Apples"
-                  value: "apples"
-                - name: "Bananas"
-                  value: "bananas"
-        _posts/static:
-          - name: "layout"
-            field:
-              element: "hidden"
-              value: "page"
-          - name: "permalink"
-            field:
-              element: "text"
-              label: "Permalink"
-              value: ""
+```yaml
+prose:
+  rooturl: '_posts'
+  siteurl: 'http://prose.github.io/starter/'
+  relativeLinks: 'http://prose.github.io/starter/links.jsonp'
+  media: 'media'
+  metadata:
+    _posts:
+      - name: "layout"
+        field:
+          element: "hidden"
+          value: "blog"
+      - name: "tags"
+        field:
+          element: "multiselect"
+          label: "Add Tags"
+          placeholder: "Choose Tags"
+          options:
+            - name: "Apples"
+              value: "apples"
+            - name: "Bananas"
+              value: "bananas"
+    _posts/static:
+      - name: "layout"
+        field:
+          element: "hidden"
+          value: "page"
+      - name: "permalink"
+        field:
+          element: "text"
+          label: "Permalink"
+          value: ""
+```
 
 Learn more about configurations on the [[Configuration]] page.
 
