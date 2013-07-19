@@ -5,16 +5,16 @@ Use it to create, edit, or delete files. Host your website for free on
 [GitHub Pages](http://pages.github.com), or set up your own
 [GitHub webhook server](http://developmentseed.org/blog/2013/05/01/introducing-jekyll-hook/).
 
-## Hit the Ground Running
+### Hit the Ground Running
 
 If you're looking to build a prose managed site on [Jekyll](http://jekyllrb.com/)
 the [Starter project](https://github.com/prose/starter) is a good place to
 start. Simply fork this into your repository and view on prose.ui from
 http://prose.io/#USERNAME/starter
 
-## Features
+### Features
 
-#### Special attention to [Jekyll](http://jekyllrb.com/) Sites
+##### Special attention to [Jekyll](http://jekyllrb.com/) Sites
 Prose provides extra features to Jekyll powered sites. Such as:
 
 - A Publish/Unpublish workflow
@@ -23,7 +23,7 @@ Prose provides extra features to Jekyll powered sites. Such as:
 - YAML Frontmatter Configuration.
 - Full site layout previewing.
 
-#### Configurations
+##### Configurations
 Often you want to provide site maintainers access to create and edit content
 but not direct access to the source code that runs a project. Or you want
 a simple authoring environment that's focused on what matters to you.
@@ -71,6 +71,6 @@ prose:
 
 Learn more about configurations on the [[Configuration]] page.
 
-#### Markdown Features
+##### Markdown Features
 Prose pays particular attention to Markdown files by providing a formatting
 toolbar and in page previewing.
