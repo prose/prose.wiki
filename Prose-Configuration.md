@@ -16,9 +16,9 @@ prose:
 | ---- | ---- | ---- |
 | `rooturl: "DIRECTORY NAME"` | No | Restricts authoring access to a directory |
 | `siteurl: "http://domain-name.com"` | Yes | Turns on Jekyll live previews. The url is the homepage of the live site. |
-| `site:` | Yes | This field accepts a list of absolute .jsonp paths to content that is loaded during Jekyll live previews. This is particularly useful for building out tags or categories that should be present during preview. |
+| `site:` | Yes | This field accepts a list of absolute .JSONP paths to content that is loaded during Jekyll live previews. This is particularly useful for building out tags or categories that should be present during preview. |
 | `media: "DIRECTORY NAME"` | No | Specify a media directory uploading images defaults to. When media is added to this directory, a listing of available assets is populated from the image dropdown link on markdown files |
-| `relativeLinks: "ABSOLUTE-URL.jsonp"` | No | Display's a list of links to a user from the link dropdown on markdown files. The url should be jsonp and structured as an array of objects in the following format: `{"text": "Local Link", "href": "http://mapbox.com" }` |
+| `relativeLinks: "ABSOLUTE-URL.JSONP"` | No | Display's a list of links to a user from the link dropdown on markdown files. The url should be JSONP and structured as an array of objects in the following format: `{"text": "Local Link", "href": "http://mapbox.com" }` |
 | [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
 ## <span id='metadata'>Metadata Configuration</span>
@@ -74,20 +74,13 @@ provided.
 - __placeholder__: _(optional string)_ Helper text in the textarea if no value
 is provided.
 
-#### Select
-- __element__: select
-- __label__: _(optional string)_ Label to the user
-- __options__: _(array or string)_
-- __placeholder__: _(optional string)_ Helper text if no value is provided
-- __lang__: _(optional string)_ Helper text if no value is provided
-
-#### Multiselect
+#### Select & Multiselect
 Allow a user to make one or more selections
 
-- __element__: multiselect
+- __element__: select OR multiselect
 - __label__: _(optional string)_ Label to the user
-- __options__: _(array or string)_ If this value is a string prose expects this
-to be a jsonp file that links to a json file structured in the following format:
+- __options__: _(array or string)_ If the value is a string prose expects this
+to be a JSONP file that links to a json file structured in the following format:
 `{"name": "Granny Apples", "value": "granny-apples" }` if this is an array key
 value should look like:
 
@@ -96,9 +89,11 @@ options:
   - name: 'Granny Apples'
     value: 'granny-apples'
 ```
-
 - __placeholder__: _(optional string)_ Helper text if no value is provided
-- __lang__: _(optional string)_ Helper text if no value is provided
+- __lang__: _(optional string)_ if a lang key is set this allows the option of
+filtering a JSONP response by language. Useful for multilingual sites in Jekyll
+
+__Multiselect only__
 - __alterable__: _(optional boolean)_ true or false whether a user can add
 additional values. Useful for tags.
 
