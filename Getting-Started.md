@@ -8,7 +8,7 @@ Use it to create, edit, or delete files. Host your website for free on
 ## Features
 
 #### Special attention to [Jekyll](http://jekyllrb.com/) Sites
-Prose provides special features to Jekyll sites that includes:
+Prose provides extra features to Jekyll powered sites. Such as:
 
 - A Publish/Unpublish workflow
 - Multilingual page translation support
