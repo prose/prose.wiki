@@ -14,7 +14,7 @@ http://prose.io/#USERNAME/starter
 
 ### Features
 
-##### Special attention to [Jekyll](http://jekyllrb.com/) Sites
+#### Special attention to [Jekyll](http://jekyllrb.com/) Sites
 Prose provides extra features to Jekyll powered sites. Such as:
 
 - A Publish/Unpublish workflow
@@ -23,7 +23,7 @@ Prose provides extra features to Jekyll powered sites. Such as:
 - YAML Frontmatter Configuration.
 - Full site layout previewing.
 
-##### Configurations
+#### Configurations
 Often you want to provide site maintainers access to create and edit content
 but not direct access to the source code that runs a project. Or you want
 a simple authoring environment that's focused on what matters to you.
@@ -71,6 +71,6 @@ prose:
 
 Learn more about configurations on the [[Configuration]] page.
 
-##### Markdown Features
+#### Markdown Features
 Prose pays particular attention to Markdown files by providing a formatting
 toolbar and in page previewing.
