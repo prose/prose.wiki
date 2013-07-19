@@ -1,9 +1,9 @@
-Configurations are managed in a text based document. To start, create a
-`prose.yml` file in your project root. __Note:__ If your project uses
-[Jekyll](https://github.com/mojombo/jekyll) add configurations as an entry
-in `_config.yml`.
+Configurations are managed as a text based document. To start, create a
+`prose.yml` file in the root of your project contents. __Note:__ If your
+project uses [Jekyll](https://github.com/mojombo/jekyll) add any configurations
+as an entry in `_config.yml`.
 
-Configuration options are defined after adding `prose:` to the heading
+Like YAML docs, options are nested after defining `prose:` as the heading:
 
 	prose:
         # Configurations ...
