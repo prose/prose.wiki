@@ -1,21 +1,30 @@
 Prose is an open source web-based authoring environment for
 [CMS-free websites](http://developmentseed.org/blog/2012/07/27/build-cms-free-websites/)
 and designed for managing content on [GitHub](http://github.com).
-Use it to create, edit, or delete files. Host your website on [GitHub Pages](http://pages.github.com)
-for free, or set up your own [GitHub webhook server](http://developmentseed.org/blog/2013/05/01/introducing-jekyll-hook/).
+Use it to create, edit, or delete files. Host your website for free on
+[GitHub Pages](http://pages.github.com), or set up your own
+[GitHub webhook server](http://developmentseed.org/blog/2013/05/01/introducing-jekyll-hook/).
 
-## Features:
+## Features
+
+#### Special attention to [Jekyll](http://jekyllrb.com/) Sites
+Prose provides special features to Jekyll sites that includes:
+
+- A Publish/Unpublish workflow
+- Multilingual page translation support
+- [Drafts](http://jekyllrb.com/docs/drafts) Management
+- YAML Frontmatter Configuration.
+- Full site layout previewing.
 
 #### Configurations
 Often you want to provide site maintainers access to create and edit content
 but not direct access to the source code that runs a project. Or you want
 a simple authoring environment that's focused on what matters to you.
-Configurations are a powerful way to customize what's provided while managing
-a site.
+Configurations are a powerful way to customize what's provided during the day
+to day management of a site.
 
-You can set up configurations by creating a `prose.yml` file (for non-jekyll
-sites) or add configurations as an entry to Jekyll powered sites in
-`_config.yml`.
+For non-jekyll sites, You can set up configurations by creating a `prose.yml`
+file or add configurations as an entry to your Jekyll site in `_config.yml`.
 
 An example configuration looks like this:
 
@@ -54,15 +63,6 @@ prose:
 ```
 
 Learn more about configurations on the [[Configuration]] page.
-
-#### Advanced support for [Jekyll](http://jekyllrb.com/)
-Prose provides special features to Jekyll sites that includes:
-
-- A Publish/Unpublish workflow
-- Multilingual page translation support
-- [Drafts](http://jekyllrb.com/docs/drafts) Management
-- YAML Frontmatter Configuration.
-- Full site layout previewing.
 
 #### Markdown Features
 Prose pays particular attention to Markdown files by providing a formatting
