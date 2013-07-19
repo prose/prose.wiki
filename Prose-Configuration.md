@@ -64,10 +64,10 @@ provide. Check out the following list of options available below:
 #### Button
 A button can be used to toggle on and off the value
 
-element: button
-label: _string_ Label to the user
-on: _string_ The name of the on value
-off: _string_ The name of the off value
+- __element__: button
+- __label__: _string_ Label to the user
+- __on__: _string_ The name of the on value
+- __off__: _string_ The name of the off value
 
 #### Checkbox
 
