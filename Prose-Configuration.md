@@ -18,7 +18,7 @@ prose:
 | `siteurl: "http://domain-name.com"` | Yes | Turns on Jekyll live previews. The url is the homepage of the live site. |
 | `site:` | Yes | This field accepts a list of absolute .jsonp paths to content that is loaded during Jekyll live previews. This is particularly useful for building out tags or categories that should be present during preview. |
 | `media: "DIRECTORY NAME"` | No | Specify a media directory uploading images defaults to. When media is added to this directory, a listing of available assets is populated from the image dropdown link on markdown files |
-| `relativeLinks: "ABSOLUTE-URL.jsonp"` | No | Display's a list of links to a user from the link dropdown on markdown files. The url should be jsonp and structured as an array of objects in the following format: ```js{"text": "Local Link", "href": "http://mapbox.com" }``` |
+| `relativeLinks: "ABSOLUTE-URL.jsonp"` | No | Display's a list of links to a user from the link dropdown on markdown files. The url should be jsonp and structured as an array of objects in the following format: `{"text": "Local Link", "href": "http://mapbox.com" }` |
 | [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
 ## <span id='metadata'>Metadata Configuration</span>
@@ -60,28 +60,73 @@ provide. Check out the following list of options available below:
 
 ### Form field attributes
 
+#### Text
+- __element__: text
+- __label__: _(optional string)_ Label to the user
+- __value__: _(optional string)_ A default value
+- __placeholder__: _(optional string)_ Helper text in the input if no value is
+provided.
+
+#### Textarea
+- __element__: text
+- __label__: _(optional string)_ Label to the user
+- __value__: _(optional string)_ A default value
+- __placeholder__: _(optional string)_ Helper text in the textarea if no value
+is provided.
+
+#### Select
+- __element__: select
+- __label__: _(optional string)_ Label to the user
+- __options__: _(array or string)_
+- __placeholder__: _(optional string)_ Helper text if no value is provided
+- __lang__: _(optional string)_ Helper text if no value is provided
+
+#### Multiselect
+Allow a user to make one or more selections
+
+- __element__: multiselect
+- __label__: _(optional string)_ Label to the user
+- __options__: _(array or string)_ If this value is a string prose expects this
+to be a jsonp file that links to a json file structured in the following format:
+`{"name": "Granny Apples", "value": "granny-apples" }` if this is an array key
+value should look like:
+
+    options:
+      - name: 'Granny Apples'
+        value: 'granny-apples'
+
+- __placeholder__: _(optional string)_ Helper text if no value is provided
+- __lang__: _(optional string)_ Helper text if no value is provided
+- __alterable__: _(optional boolean)_ true or false whether a user can add
+additional values. Useful for tags.
+
+#### Hidden
+This is particularly useful for frontmatter fields that should always have a
+fixed value and not changed. An good example is the layout field a file inherits.
+
+- __element__: hidden
+- __value__: _(optional string)_ The default value
+
+#### Text
+- __element__: text
+- __label__: _(optional string)_ Label to the user
+- __value__: _(optional integer)_ A default integer
 
 #### Button
 A button can be used to toggle on and off the value
 
 - __element__: button
-- __label__: _string_ Label to the user
-- __on__: _string_ The name of the on value
-- __off__: _string_ The name of the off value
+- __label__: _(optional string)_ Label to the user
+- __on__: _(string)_ The name of the on value
+- __off__: _(string)_ The name of the off value
 
 #### Checkbox
+Toggles on a boolean state
 
-element: checkbox
-label: _string_ Label to the user
-
-#### Text
-#### Textarea
-#### Button/Checkbox
-#### Select
-#### Multiselect
-#### Hidden
-This is particularly useful for frontmatter fields that should always have a
-fixed value and not changed. An good example is the layout field a file inherits.
+- __element__: button
+- __label__: _(optional string)_ Label to the user
+- __value__: _(string)_ The value you wish to turn on and off
+- __checked__: _(boolean)_ True or False
 
 ### Working with content types in prose
 
