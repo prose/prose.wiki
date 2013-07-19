@@ -6,7 +6,7 @@ for free, or set up your own [GitHub webhook server](http://developmentseed.org/
 
 ## Features:
 
-### Configurations
+#### Configurations
 Often you want to provide site maintainers access to create and edit content
 but not direct access to the source code that runs a project. Or you want
 a simple authoring environment that's focused on what matters to you.
@@ -55,7 +55,7 @@ prose:
 
 Learn more about configurations on the [[Configuration]] page.
 
-### Advanced support for [Jekyll](http://jekyllrb.com/)
+#### Advanced support for [Jekyll](http://jekyllrb.com/)
 Prose provides special features to Jekyll sites that includes:
 
 - A Publish/Unpublish workflow
@@ -64,7 +64,7 @@ Prose provides special features to Jekyll sites that includes:
 - YAML Frontmatter Configuration.
 - Full site layout previewing.
 
-### Markdown Features
+#### Markdown Features
 Prose pays particular attention to Markdown files by providing a formatting
 toolbar and in page previewing.
 
