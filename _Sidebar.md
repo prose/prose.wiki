@@ -1,3 +1,5 @@
-[[Getting Started]]
-[[Configuration]]
-[[Changelog]]
+##### Table of Contents
+
+- [[Getting Started]]
+- [[Configuration]]
+- [[Changelog]]
