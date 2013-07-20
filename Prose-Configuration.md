@@ -81,8 +81,8 @@ Allow a user to make one or more selections
 - __label__: _(optional string)_ Label to the user
 - __options__: _(array or string)_ If the value is a string prose expects this
 to be a JSONP file that links to a json file structured in the following format:
-`{"name": "Granny Apples", "value": "granny-apples" }` if this is an array key
-value should look like:
+`{"name": "Granny Apples", "value": "granny-apples" }` if this is an array the
+formal should look like:
 
 ```yaml
 options:
@@ -93,7 +93,7 @@ options:
 - __lang__: _(optional string)_ if a lang key is set this allows the option of
 filtering a JSONP response by language. Useful for multilingual sites in Jekyll
 
-__Multiselect only__
+__(Multiselect only)__
 - __alterable__: _(optional boolean)_ true or false whether a user can add
 additional values. Useful for tags.
 
@@ -118,7 +118,7 @@ A button can be used to toggle on and off the value
 - __off__: _(string)_ The name of the off value
 
 #### Checkbox
-Toggles on a boolean state
+Toggles on a true or false state
 
 - __element__: button
 - __label__: _(optional string)_ Label to the user
