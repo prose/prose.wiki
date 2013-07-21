@@ -19,7 +19,7 @@ prose:
 | `site:` | Yes | This field accepts a list of absolute .JSONP paths to content that is loaded during Jekyll live previews. This is particularly useful for building out tags or categories that should be present during preview. |
 | `media: "DIRECTORY NAME"` | No | Specify a media directory uploading images defaults to. When media is added to this directory, a listing of available assets is populated from the image dropdown link on markdown files |
 | `relativeLinks: "ABSOLUTE-URL.JSONP"` | No | Display's a list of links to a user from the link dropdown on markdown files. The url should be JSONP and structured as an array of objects in the following format: `{"text": "Local Link", "href": "http://mapbox.com" }` |
-| [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
+| `metadata:` [See options below](#metadata) | Yes | Removes editing yml front matter to provide clean dropdown forms to select default options |
 
 ## <span id='metadata'>Metadata Configuration</span>
 
