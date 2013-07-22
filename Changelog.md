@@ -1,4 +1,4 @@
-#### Note that new changes and updates are reflected in pull requests.
+#### Note: new changes and updates are reflected in pull requests.
 
 **1.0.0** -  *May 8 2013*
 
