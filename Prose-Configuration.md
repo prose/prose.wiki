@@ -66,7 +66,7 @@ provide. Check out the following list of options available below:
 - __value__: _(optional string)_ A default value
 - __placeholder__: _(optional string)_ Helper text in the input if no value is
 provided.
-- __type__: _(required string)_ text
+- __type__: text
 
 #### Textarea
 - __element__: text
@@ -109,7 +109,7 @@ fixed value and not changed. An good example is the layout field a file inherits
 - __element__: number
 - __label__: _(optional string)_ Label to the user
 - __value__: _(optional integer)_ A default integer
-- __type__: _(required string)_ number
+- __type__: number
 
 #### Button
 A button can be used to toggle on and off the value
