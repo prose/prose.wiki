@@ -124,8 +124,7 @@ Toggles on a true or false state
 
 - __element__: checkbox
 - __label__: _(optional string)_ Label to the user
-- __value__: _(string)_ The value you wish to turn on and off
-- __checked__: _(boolean)_ True or False
+- __checked__: _(boolean)_ true or false
 
 ### Working with content types in prose
 
