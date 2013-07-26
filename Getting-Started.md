@@ -12,18 +12,22 @@ the [Starter project](https://github.com/prose/starter) is a good place to
 start. Simply fork this into your repository and view on prose.ui from
 http://prose.io/#USERNAME/starter
 
-### Features
+### Features:
 
-#### Special attention to [Jekyll](http://jekyllrb.com/) Sites
-Prose provides extra features to Jekyll powered sites. Such as:
+__Image Uploading__  
+When editing markdown documents you can drag and drop images onto the page
+which are uploaded to a media directory you specify in your configuration
+or the current directory.
 
-- A Publish/Unpublish workflow
-- Multilingual page translation support
-- [Drafts](http://jekyllrb.com/docs/drafts) Management
-- YAML Frontmatter Configuration.
-- Full site layout previewing.
+__Mobile Layout__  
+Prose is designed as a mobile ready application and is particularly well
+suited for the iPad.
 
-#### Configurations
+__Markdown Features__  
+Prose pays particular attention to Markdown files by providing a formatting
+toolbar and in page previewing.
+
+__Configurations__  
 Often you want to provide site maintainers access to create and edit content
 but not direct access to the source code that runs a project. Or you want
 a simple authoring environment that's focused on what matters to you.
@@ -69,8 +73,13 @@ prose:
           value: ""
 ```
 
-Learn more about configurations on the [[Prose Configuration]] page.
+__Special attention to [Jekyll](http://jekyllrb.com/) Sites__  
+Prose provides extra features to Jekyll powered sites. Such as:
 
-#### Markdown Features
-Prose pays particular attention to Markdown files by providing a formatting
-toolbar and in page previewing.
+- A Publish/Unpublish workflow
+- Multilingual page translation support
+- [Drafts](http://jekyllrb.com/docs/drafts) Management
+- YAML Frontmatter Configuration.
+- Full site layout previewing.
+
+Learn more about configurations on the [[Prose Configuration]] page.
