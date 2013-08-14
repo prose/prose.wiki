@@ -69,7 +69,7 @@ provided.
 - __type__: text
 
 #### Textarea
-- __element__: text
+- __element__: textarea
 - __label__: _(optional string)_ Label to the user
 - __value__: _(optional string)_ A default value
 - __placeholder__: _(optional string)_ Helper text in the textarea if no value
