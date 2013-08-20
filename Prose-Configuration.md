@@ -10,6 +10,8 @@ prose:
     # Configurations ...
 ```
 
+See a complete example on the [[Getting-Started]] page under "Configurations," or see the link to example configurations below under "Is there a list of example configurations anywhere?"
+
 ## Options
 
 | Setting | Jekyll Specific? | Description |
