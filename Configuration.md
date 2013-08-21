@@ -1,0 +1,1 @@
+Moved here: https://github.com/prose/prose/wiki/Prose-Configuration
