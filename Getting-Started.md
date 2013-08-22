@@ -9,7 +9,7 @@ Use it to create, edit, or delete files. Host your website for free on
 
 If you're looking to build a prose managed site on [Jekyll](http://jekyllrb.com/)
 the [Starter project](https://github.com/prose/starter) is a good place to
-start. Simply fork this into your repository and view on prose.ui from
+start. Simply fork this into your repository and view on prose.io from
 http://prose.io/#USERNAME/starter
 
 ### Features:
