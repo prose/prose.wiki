@@ -1,5 +1,5 @@
 Configurations are managed as a text based document. To start, create a
-`prose.yml` file in the root of your project contents. __Note:__ If your
+`_prose.yml` file in the root of your project contents. __Note:__ If your
 project uses [Jekyll](https://github.com/mojombo/jekyll) add any configurations
 as an entry in `_config.yml`.
 
