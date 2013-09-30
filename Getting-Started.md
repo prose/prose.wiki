@@ -34,7 +34,7 @@ a simple authoring environment that's focused on what matters to you.
 Configurations are a powerful way to customize what's provided during the day
 to day management of a site.
 
-For non-jekyll sites, You can set up configurations by creating a `prose.yml`
+For non-jekyll sites, You can set up configurations by creating a `_prose.yml`
 file or add configurations as an entry to your Jekyll site in `_config.yml`.
 
 An example configuration looks like this:
