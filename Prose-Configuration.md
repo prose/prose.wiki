@@ -65,6 +65,7 @@ provide. Check out the following list of options available below:
 #### Text
 - __element__: text
 - __label__: _(optional string)_ Label to the user
+- __help__: _(optional string)_ Help/description to accompany a label
 - __value__: _(optional string)_ A default value
 - __placeholder__: _(optional string)_ Helper text in the input if no value is
 provided.
@@ -73,6 +74,7 @@ provided.
 #### Textarea
 - __element__: textarea
 - __label__: _(optional string)_ Label to the user
+- __help__: _(optional string)_ Help/description to accompany a label
 - __value__: _(optional string)_ A default value
 - __placeholder__: _(optional string)_ Helper text in the textarea if no value
 is provided.
@@ -82,6 +84,7 @@ Allow a user to make one or more selections
 
 - __element__: select OR multiselect
 - __label__: _(optional string)_ Label to the user
+- __help__: _(optional string)_ Help/description to accompany a label
 - __options__: _(array or string)_ If the value is a string prose expects this
 to be a JSONP file that links to a json file structured in the following format:
 `{"name": "Granny Apples", "value": "granny-apples" }` if this is an array the
@@ -110,6 +113,7 @@ fixed value and not changed. An good example is the layout field a file inherits
 #### Number
 - __element__: number
 - __label__: _(optional string)_ Label to the user
+- __help__: _(optional string)_ Help/description to accompany a label
 - __value__: _(optional integer)_ A default integer
 - __type__: number
 
@@ -118,6 +122,7 @@ A button can be used to toggle on and off the value
 
 - __element__: button
 - __label__: _(optional string)_ Label to the user
+- __help__: _(optional string)_ Help/description to accompany a label
 - __on__: _(string)_ The name of the on value
 - __off__: _(string)_ The name of the off value
 
@@ -126,6 +131,7 @@ Toggles on a true or false state
 
 - __element__: checkbox
 - __label__: _(optional string)_ Label to the user
+- __help__: _(optional string)_ Help/description to accompany a label
 - __value__: _(boolean)_ true or false
 
 ### Working with content types in prose
