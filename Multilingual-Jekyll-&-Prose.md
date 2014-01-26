@@ -1,5 +1,8 @@
 Todo: Write this out
 
+Have a look at the example project [tristens Multilingual prose config](https://github.com/tristen/multilingual).
+
+
 Prose provides a workflow for maintaining multilingual sites built in Jekyll.
 An example of this in action is in the new
 [http://healthcare.gov](https://github.com/CMSgov/healthcare.gov) website
