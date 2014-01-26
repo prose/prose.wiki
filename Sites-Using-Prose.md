@@ -9,3 +9,4 @@ file*
 - [Prose/Starter](https://github.com/prose/starter) ([configuration](https://github.com/prose/starter/blob/gh-pages/_config.yml#L4-L57))
 - [HealthCare.gov](https://github.com/CMSgov/healthcare.gov) ([configuration](https://github.com/CMSgov/healthcare.gov/blob/master/_config.yml#L70-L441)) (no longer available)
 - [Trunk Club Tech Blog](http://techblog.trunkclub.com) ([configuration](https://github.com/trunkclub/trunkclub.github.io/blob/source/_config.yml#L107-L148))
+- [Restaurant Equi-table](http://equi-table.ch) ([configuration](https://github.com/mklarmann/equitable/blob/gh-pages/_config.yml))
