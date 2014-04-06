@@ -155,6 +155,8 @@ prose:
           value: "blog"
 ```
 
+To use the `blog` content type as defined above, you would navigate to the `blog` sub-directory of `_posts` (creating it if it does not already exist), then click `New file`. This will create a new piece of content with the `blog` content type fields loaded in the metadata editor.
+
 ### Is there a list of example configurations anywhere?
 
 Yes! An ever growing one that you can add to as well. Check out [[Sites Using Prose]]
