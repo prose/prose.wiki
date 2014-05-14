@@ -12,3 +12,4 @@ file*
 - [Restaurant Equi-table](http://equi-table.ch) ([configuration](https://github.com/mklarmann/equitable/blob/gh-pages/_config.yml))
 - [The C & C++ Brazil Users Group](http://ccppbrasil.github.io/) ([configuration](https://github.com/ccppbrasil/ccppbrasil.github.io/blob/master/_config.yml))
 - [MailTa.pe](http://mailta.pe) ([configuration](https://github.com/MailTape/MailTape.github.io/blob/master/_config.yml))
+- [Panic Button](http://panicbutton.io) ([configuration](https://github.com/TeamPanicButton/teampanicbutton.github.io/blob/master/_config.yml))
