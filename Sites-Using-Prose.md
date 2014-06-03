@@ -13,3 +13,4 @@ file*
 - [The C & C++ Brazil Users Group](http://ccppbrasil.github.io/) ([configuration](https://github.com/ccppbrasil/ccppbrasil.github.io/blob/master/_config.yml))
 - [MailTa.pe](http://mailta.pe) ([configuration](https://github.com/MailTape/MailTape.github.io/blob/master/_config.yml))
 - [Panic Button](http://panicbutton.io) ([configuration](https://github.com/TeamPanicButton/teampanicbutton.github.io/blob/master/_config.yml))
+- [Frontender Magazine](http://frontender.info/)
