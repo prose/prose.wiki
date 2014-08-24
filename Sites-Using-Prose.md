@@ -15,3 +15,4 @@ file*
 - [Panic Button](http://panicbutton.io) ([configuration](https://github.com/TeamPanicButton/teampanicbutton.github.io/blob/master/_config.yml))
 - [Frontender Magazine](http://frontender.info/)
 - [HS Hackers NYC](http://nyc.hshackers.org) ([configuration](https://github.com/hshackers/nyc/blob/gh-pages/_prose.yml))
+- [Sylvain Durand](https://sylvain.durand.tf) ([configuration](https://github.com/sylvaindurand/sylvaindurand.github.io/blob/master/_config.yml))
