@@ -134,6 +134,21 @@ Toggles on a true or false state
 - __help__: _(optional string)_ Help/description to accompany a label
 - __value__: _(boolean)_ true or false
 
+### Post titles
+
+You can provide a more user-friendly interface for setting the titles of posts by specifying a `title` field:
+
+```
+metadata:
+  _posts:
+    - name: "title"
+      field:
+        element: "text"
+        label: "title"
+```
+
+This replaces the filename field in the UI (which, by default, displays the whole filename, like `2014-03-02-goto-considered-harmful.md`) with a field for a human-readable title (like "GOTO Considered Harmful"). Prose will then deduce the filename from the title, and save the title into the YAML front matter.
+
 ### Working with content types in prose
 
 Not all content is the same. Jekyll sites can have blogs, static pages,
