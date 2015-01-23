@@ -81,9 +81,9 @@ prose:
 __Special attention to [Jekyll](http://jekyllrb.com/) Sites__  
 Prose provides extra features to Jekyll powered sites. Such as:
 
-- A Publish/Unpublish workflow
-- Multilingual page translation support
-- [Drafts](http://jekyllrb.com/docs/drafts) Management
+- A Publish/Unpublish workflow.
+- Multilingual page translation support.
+- [Drafts](http://jekyllrb.com/docs/drafts) Management.
 - YAML Frontmatter Configuration.
 - Full site layout previewing.
 
