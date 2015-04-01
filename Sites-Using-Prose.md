@@ -17,3 +17,4 @@ file*
 - [HS Hackers NYC](http://nyc.hshackers.org) ([configuration](https://github.com/hshackers/nyc/blob/gh-pages/_prose.yml))
 - [Sylvain Durand](https://sylvain.durand.tf) ([configuration](https://github.com/sylvaindurand/sylvaindurand.github.io/blob/master/_config.yml)) (no longer available)
 - [Rebecca Diane Harris](http://www.rebeccadianeharris.com) ([configuration](https://github.com/becbec1/becbec1.github.io/blob/master/_config.yml))
+- [Robert's Blog](http://www.robertiagar.com/) ([configuration](https://github.com/robertiagar/robertiagar.com/blob/gh-pages/_config.yml))
