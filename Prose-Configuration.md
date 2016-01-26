@@ -89,7 +89,7 @@ Allow a user to make one or more selections
 - __options__: _(array or string)_ If the value is a string prose expects this
 to be a JSONP file that links to a json file structured in the following format:
 `{"name": "Granny Apples", "value": "granny-apples" }` if this is an array the
-formal should look like:
+format should look like:
 
 ```yaml
 options:
