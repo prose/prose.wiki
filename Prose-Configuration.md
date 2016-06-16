@@ -178,4 +178,4 @@ To use the `blog` content type as defined above, you would navigate to the `blog
 Yes! An ever growing one that you can add to as well. Check out [[Sites Using Prose]]
 
 ## Variables
-- `CURRENT_DATETIME`: Provides a variable that will insert the current date and time in the following format `YYYY-MM-DD HH:MM` upon page creation.  Useful when added to the `date:` field in the frontmatter.
+- `CURRENT_DATETIME`: Provides a variable that will insert the current date and time in the following format `YYYY-MM-DD HH:MM` upon page creation. Use it as the meta `value` (and not the `placeholder`). Useful when added to the `date:` field in the frontmatter.
