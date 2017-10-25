@@ -179,4 +179,25 @@ To use the `blog` content type as defined above, you would navigate to the `blog
 Yes! An ever growing one that you can add to as well. Check out [[Sites Using Prose]]
 
 ## Variables
-- `CURRENT_DATETIME`: Provides a variable that will insert the current date and time in the following format `YYYY-MM-DD HH:MM` upon page creation. Configure it as the `value` in your metadata presets (and not the `placeholder`). Useful when added to the `date:` field in the frontmatter.
+
+These variables are placeholders that Prose will replace with real values when creating a new page. Configure these as the `value` in your metadata presets (and not the `placeholder`).
+
+- `CURRENT_DATETIME`: Inserts the current date and time in the following format `YYYY-MM-DD HH:MM` upon page creation. Useful when added to the `date:` field in the frontmatter.
+- `CURRENT_USER`: Inserts the current username upon page creation. By default, the username is what Prose uses to authenticate. You can change this behavior by including a `users` list in your prose configuration, where each item is a map with `login` and `user` key. The `login` should match your authenticated login name.
+
+So if your Github handle is [dereklieu](https://github.com/dereklieu), then your prose configuration would look like this:
+
+```(yml)
+prose:
+  metadata:
+    _posts:
+      - name: "User"
+        field:
+          element: "hidden"
+          value: CURRENT_USER
+  users:
+    - login: "dereklieu"
+      user: "Derek Lieu"
+```
+
+You can also use the `CURRENT_USER` placeholder to set default rooturls for repos with many users, ie. `rooturl: _posts/CURRENT_USER/`.
