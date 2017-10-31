@@ -51,10 +51,13 @@ displayed to the user.
 As an example, an entry like `layout: blog` in your file should be configured
 in the following way:
 
-      - name: "layout"
-        field:
-          element: "hidden"
-          value: "blog"
+
+```yaml
+- name: "layout"
+  field:
+    element: "hidden"
+    value: "blog"
+```
 
 Where name is an exact match to the frontmatter key. Here I have chosen to
 display this element as hidden to the user as this should never be altered.
@@ -163,13 +166,13 @@ prose:
     _posts:
       - name: "category"
         field:
-          element: "hidden"
-          value: "articles"
+          element: "hidden"
+          value: "articles"
     _posts/blog:
       - name: "category"
         field:
-          element: "hidden"
-          value: "blog"
+          element: "hidden"
+          value: "blog"
 ```
 
 To use the `blog` content type as defined above, you would navigate to the `blog` sub-directory of `_posts` (creating it if it does not already exist), then click `New file`. This will create a new piece of content with the `blog` content type fields loaded in the metadata editor.
