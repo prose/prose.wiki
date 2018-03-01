@@ -15,3 +15,4 @@ file*
 - [Rebecca Diane Harris](http://www.rebeccadianeharris.com) ([configuration](https://github.com/becbec1/becbec1.github.io/blob/master/_config.yml))
 - [Robert's Blog](http://www.robertiagar.com/) ([configuration](https://github.com/robertiagar/robertiagar.com/blob/gh-pages/_config.yml))
 - [Indexmod Encyclopedia](https://indexmod.github.io/encyclopedia/index) ([configuration](https://github.com/indexmod/encyclopedia/blob/master/_config.yml))
+- [Abdul Rauf's blog](https://blog.armujahid.me) ([configuration](https://github.com/armujahid/blog.armujahid.me/blob/master/_config.yml))
