@@ -90,9 +90,9 @@ Allow a user to make one or more selections
 - __label__: _(optional string)_ Label to the user
 - __help__: _(optional string)_ Help/description to accompany a label
 - __value__: _(optional string)_ A default value (multiselect elements can accept either a single value, or a list of default values)
-- __options__: _(array or string)_ If the value is a string prose expects this
-to be a JSONP file that links to a json file structured in the following format:
-`{"name": "Granny Apples", "value": "granny-apples" }` if this is an array the
+- __options__: _(array or string)_ If the value is a string, prose expects this
+to be an https url that links to a JSONP file structured in the following format:
+`callback([{"name": "Granny Apples", "value": "granny-apples" }])`. If your metadata configuration depends on multiple jsonp files, [you must use different callback names by specifying `?callback={callback_name}` to the end of the url](https://github.com/prose/prose/issues/1021#issuecomment-377710173). If this is an array the
 format should look like:
 
 ```yaml
