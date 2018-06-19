@@ -16,3 +16,4 @@ file*
 - [Robert's Blog](http://www.robertiagar.com/) ([configuration](https://github.com/robertiagar/robertiagar.com/blob/gh-pages/_config.yml))
 - [Indexmod Encyclopedia](https://indexmod.github.io/encyclopedia/index) ([configuration](https://github.com/indexmod/encyclopedia/blob/master/_config.yml))
 - [Abdul Rauf's blog](https://armujahid.me) ([configuration](https://github.com/armujahid/armujahid.me/blob/master/_config.yml))
+- [Vipond for Congress](https://vipondforcongress.com) ([configuration](https://raw.githubusercontent.com/jennifervipond/jennifervipond.github.io/master/_config.yml?token=AKqrfvDym0PNSAwVYmbTzUrcM5QpKX8eks5bMm5swA%3D%3D))
