@@ -1,1 +1,1 @@
-[Blog Luis Justin](https://luisjustin.com.br)[( configuration )](https://github.com/HelloWar75/blog-luisjustin/blob/main/_config.yml)
+[Blog Luis Justin](https://luisjustin.com.br) [( configuration )](https://github.com/HelloWar75/blog-luisjustin/blob/main/_config.yml)
